@@ -1,0 +1,13 @@
+# Private signing material must never enter this public repository.
+*.key
+*.p12
+*.pfx
+*.pem
+!catalog/keys/keerthu_catalog_public.pem
+.env
+.env.*
+
+# Local/editor files
+.DS_Store
+.idea/
+.vscode/
