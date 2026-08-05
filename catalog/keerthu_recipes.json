@@ -1,5 +1,42 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026-08",
-  "recipes": []
+  "catalogVersion": "2026-08-1",
+  "recipes": [
+    {
+      "id": "catalog-test-lemon-water",
+      "publishedAt": "2026-08-05T15:00:00Z",
+      "title": "TEST - Lemon Water",
+      "description": "Temporary Keerthu catalog recipe used to verify secure Android and iOS synchronization.",
+      "servings": 1,
+      "yieldUnit": "serving",
+      "totalTimeMinutes": 1,
+      "prepTimeMinutes": 1,
+      "cookTimeMinutes": 0,
+      "tags": [
+        "Test",
+        "Drink"
+      ],
+      "diet": "Vegetarian",
+      "ingredients": [
+        {
+          "quantity": 1,
+          "unit": "cup",
+          "item": "water"
+        },
+        {
+          "quantity": 1,
+          "unit": "slice",
+          "item": "lemon"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Add the lemon slice to the water."
+        },
+        {
+          "text": "Confirm this temporary recipe appears in Keerthu Recipes, then remove it after the synchronization test."
+        }
+      ]
+    }
+  ]
 }
